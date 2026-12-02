@@ -1,0 +1,10 @@
+{
+  "input": {
+    "vars-alpha": 0.5,
+    "vars-plot_title": "",
+    "vars-size": 2,
+    "vars-x": "critics_score",
+    "vars-y": "audience_score",
+    "vars-z": "genre"
+  }
+}

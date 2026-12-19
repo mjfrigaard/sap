@@ -29,6 +29,7 @@ describe(
           app$set_inputs(`aes-plot_title` = "New plot title")
 
           app$expect_values()
+          app$stop()
           
       test_logger(end = 'prod-feat-01', msg = "update x, y, and z")
       

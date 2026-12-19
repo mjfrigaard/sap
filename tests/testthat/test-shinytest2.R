@@ -17,6 +17,7 @@ describe("Feature 1: Scatter plot data visualization dropdowns
                 app$set_inputs(`vars-x` = "critics_score")
                 app$set_inputs(`vars-z` = "genre")
                 app$expect_values()
+                app$stop()
        })
      }) 
   describe("Scenario B: Change dropdown values for plotting
@@ -33,6 +34,7 @@ describe("Feature 1: Scatter plot data visualization dropdowns
                 app$set_inputs(`aes-size` = 3)
                 app$set_inputs(`aes-plot_title` = "New plot title")
                 app$expect_values()
+                app$stop()
         })
       })
 

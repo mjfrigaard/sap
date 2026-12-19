@@ -22,6 +22,7 @@ describe("Scenario A: Change dropdown values for plotting
   expect_equal(object = test_values[['export']]$`plot-x`, expected = "imdb_rating")
   expect_equal(object = test_values[['export']]$`plot-y`, expected = "audience_score")
   expect_equal(object = test_values[['export']]$`plot-z`, expected = "mpaa_rating")
+  app$stop()
 
   })
 })
